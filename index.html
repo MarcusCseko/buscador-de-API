@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador para API de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Consumindo API de Usuários</h1>
+            <p>Clique no botão abaixo para buscar API</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <button id="fetchButton" class="btn-primary">
+                    <span class="btn-text">Buscar Usuários</span>
+                    <div class="spinner hidden" id="spinner"></div>
+                </button>
+                
+                <div class="api-status">
+                    <span id="statusText">Status: Pronto para buscar</span>
+                </div>
+            </div>
+
+            <div id="errorMessage" class="error-message hidden">
+                <div class="error-content">
+                    <span class="error-icon">⚠️</span>
+                    <span id="errorText"></span>
+                </div>
+            </div>
+
+            <div id="results" class="results-container">
+                <!-- Os resultados serão inseridos aqui dinamicamente -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Dados fornecidos por <a href="https://jsonplaceholder.typicode.com/" target="_blank">JSONPlaceholder API</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
